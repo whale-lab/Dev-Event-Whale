@@ -24,9 +24,9 @@ Dev Event는 개발자 행사 정보 서비스 '데브이벤트'를 웨일 사�
 2. 아이콘을 누르면 사이드바에 데브이벤트 행사 일정이 열립니다.
 
 ■ 권한 안내
-이 확장앱은 데브이벤트 웹(dev-event.vercel.app)을 사이드바에 표시하는 데 필요한 권한만 사용합니다. 데브이벤트 웹은 다른 페이지 안에 표시되지 않도록 설정되어 있어서, 이 확장앱의 사이드바 화면에서만 그 제한을 풀어 줍니다. 다른 웹사이트에는 영향을 주지 않으며, 확장앱이 따로 수집하거나 저장하는 개인정보는 없습니다.
+이 확장앱은 데브이벤트 웹(devevent.app)을 사이드바에 표시하는 데 필요한 권한만 사용합니다. 데브이벤트 웹은 다른 페이지 안에 표시되지 않도록 설정되어 있어서, 이 확장앱의 사이드바 화면에서만 그 제한을 풀어 줍니다. 다른 웹사이트에는 영향을 주지 않으며, 확장앱이 따로 수집하거나 저장하는 개인정보는 없습니다.
 
-행사 정보는 데브이벤트(https://dev-event.vercel.app)에서 제공합니다.
+행사 정보는 데브이벤트(https://devevent.app)에서 제공합니다.
 ```
 
 ## 상세 설명 (English)
@@ -50,9 +50,19 @@ Dev Event brings Dev Event, a Korean developer event information service, into t
 2. Click the icon to open the Dev Event schedule in the sidebar.
 
 ■ Permissions
-This extension only uses the permissions needed to show the Dev Event website (dev-event.vercel.app) in the sidebar. The website is set not to be displayed inside other pages, so the extension lifts that restriction only for its own sidebar page. It does not affect other websites, and the extension itself does not collect or store any personal information.
+This extension only uses the permissions needed to show the Dev Event website (devevent.app) in the sidebar. The website is set not to be displayed inside other pages, so the extension lifts that restriction only for its own sidebar page. It does not affect other websites, and the extension itself does not collect or store any personal information.
 
-Event information is provided by Dev Event (https://dev-event.vercel.app). The service is in Korean.
+Event information is provided by Dev Event (https://devevent.app). The service is in Korean.
+```
+
+## 업데이트 내용 (v1.1.1)
+
+```text
+• 데브이벤트 웹 주소가 devevent.app으로 바뀌면서 사이드바에 "연결을 거부했습니다"가 표시되던 문제를 고쳤습니다.
+```
+
+```text
+• Fixed an issue where the sidebar showed "refused to connect" after the Dev Event website moved to devevent.app.
 ```
 
 ## 업데이트 내용 (v1.1.0)
