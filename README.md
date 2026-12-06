@@ -16,7 +16,7 @@
 | --- | --- |
 | `manifest.json` | Manifest V3 매니페스트. 사이드바(`sidebar_action`), 권한, 아이콘을 정의합니다. |
 | `background.js` | 서비스 워커. 설치·업데이트 시 iframe 허용 규칙을 등록합니다. |
-| `static/index.html` | 사이드바 페이지. `https://devevent.app/`을 iframe으로 띄웁니다. |
+| `static/index.html` | 사이드바 페이지. `https://devevent.app/events?utm_source=whale&utm_medium=sidebar`를 iframe으로 띄웁니다. 주소 뒤 표시는 웹 통계에서 사이드바로 들어온 방문을 가려내는 용도입니다. `/`는 `/events`로 넘어가면서 표시가 떨어지므로 `/events`를 바로 엽니다. |
 | `_locales/` | 한국어(`ko`), 영어(`en`) 메시지 |
 | `images/` | 아이콘. 사이드바용은 `sidebar-icon-16/32.png`, 확장앱용은 `dev-event-48/128.png`입니다. |
 | `store/` | 웨일 스토어 등록용 스크린샷(1280×800)과 상세 설명·업데이트 문구(`description.md`). 확장앱 동작에는 쓰이지 않으므로 스토어에 올릴 ZIP에는 넣지 않습니다. |
@@ -76,6 +76,10 @@ V=$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
 ## 도메인 변경 대응 (v1.1.1)
 
 `dev-event.vercel.app`이 `https://devevent.app/`으로 301 리다이렉트되도록 바뀌었습니다. 헤더 제거 규칙은 요청 도메인이 `dev-event.vercel.app`인 응답에만 걸려 있었기 때문에, 리다이렉트된 `devevent.app` 응답의 `X-Frame-Options: SAMEORIGIN`은 그대로 남아 사이드바에 "devevent.app에서 연결을 거부했습니다"가 표시됐습니다. 그래서 iframe 주소, `host_permissions`, 규칙의 `requestDomains`를 모두 `devevent.app`으로 바꿨습니다.
+
+## 유입 경로 표시 (v1.1.2)
+
+사이드바로 들어온 방문을 데브이벤트 웹 통계에서 구분할 수 있도록 iframe 주소를 `https://devevent.app/events?utm_source=whale&utm_medium=sidebar`로 바꿨습니다. `https://devevent.app/`은 `/events`로 308 리다이렉트되는데, 이때 `?utm_...` 쿼리가 떨어지므로 처음부터 `/events`를 엽니다. 도메인은 그대로 `devevent.app`이라 권한과 헤더 제거 규칙은 바꾸지 않았습니다.
 
 ## 참고
 

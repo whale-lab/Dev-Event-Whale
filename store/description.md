@@ -55,6 +55,16 @@ This extension only uses the permissions needed to show the Dev Event website (d
 Event information is provided by Dev Event (https://devevent.app). The service is in Korean.
 ```
 
+## 업데이트 내용 (v1.1.2)
+
+```text
+• 사이드바를 열면 데브이벤트 행사 목록 화면이 바로 열리도록 바꿨습니다.
+```
+
+```text
+• The sidebar now opens the Dev Event event list directly.
+```
+
 ## 업데이트 내용 (v1.1.1)
 
 ```text
